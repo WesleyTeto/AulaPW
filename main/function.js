@@ -3,7 +3,7 @@ const { createApp } = Vue;
 createApp({
     data() {
         return {
-            mesAtual: 10,
+            mesAtual: 11,
             anoAtual: 2026,
 
             diaSelecionado: null,

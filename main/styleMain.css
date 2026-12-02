@@ -8,13 +8,13 @@ body {
     height: 100%;
     font-family: "open sans";
     color: white;
-    background: linear-gradient(190deg, rgb(152, 195, 252), rgb(103, 128, 255));
+    background: linear-gradient(190deg, rgb(152, 192, 243), rgb(103, 174, 255));
     background-repeat: no-repeat;
 }
 
 .container {
     width: 100vw;
-    background: linear-gradient(25deg, rgb(245, 250, 255), rgb(160, 176, 255));
+    background-color: rgb(152, 195, 252);
     background-repeat: no-repeat;
 }
 
@@ -84,6 +84,7 @@ body {
     align-items: center;
     color: rgb(24, 24, 24);
     margin: 20px;
+    text-transform: uppercase;
 
     & .botaoMes {
         border: none;
