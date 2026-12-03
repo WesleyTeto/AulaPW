@@ -8,29 +8,27 @@ body {
     height: 100%;
     font-family: "open sans";
     color: white;
-    background: linear-gradient(190deg, rgb(152, 192, 243), rgb(103, 174, 255));
     background-repeat: no-repeat;
 }
 
 .container {
     width: 100vw;
-    background-color: rgb(152, 195, 252);
-    background-repeat: no-repeat;
+    background-color: rgb(248, 248, 248);
 }
 
 .topo {
+    height: 8vh; width: 100vw;
     display: flex;
     justify-content: center;
     align-items: center;
-    max-width: 1400px;
     margin: auto;
-    padding: 10px 0 30px;
+    background-color: rgb(152, 195, 252);
 }
 
 .logo {
+    height: 8vh;
     display: flex;
     align-items: center;
-    gap: 12px;
     color: #ffffff;
 }
 
@@ -48,12 +46,15 @@ body {
 }
 
 .botaoVoltar {
+    width: 150px; height: 40px;
     color: rgb(24, 24, 24);
     border: none;
+    margin: 20px;
     background-color: transparent;
     padding: 8px 20px;
     font-size: 20px;
     transition: 0.6s;
+    position: absolute;
 
     & i {
         font-size: 20px;
@@ -105,13 +106,13 @@ body {
 .agendaAll {
     width: 97vw;
     height: 110vh;
-    background-color: white;
+    background-color:white;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    border: 5px solid white;
-    box-shadow: 0px 0px 20px rgb(152, 195, 252);
+    border: 5px solid rgb(152, 195, 252);
+    box-shadow: 0px 0px 20px rgb(235, 235, 235);
     margin-bottom: 100px;
 }
 
@@ -361,7 +362,7 @@ strong.blue {
     border-left: 3px solid #3978d5;
     border-radius: 4px;
     padding: 4px 6px;
-    font-size: 10px;
+    font-size: 15px;
     overflow: hidden;
 }
 
@@ -413,7 +414,7 @@ strong.blue {
 
     padding: 18px 10px;
 
-    background: #f5f8fc;
+    background: rgb(243, 243, 243);
     border: 1px solid #e2eaf3;
     border-radius: 12px;
 

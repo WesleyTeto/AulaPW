@@ -16,15 +16,14 @@
 </head>
 
 <body>
+    <a href="../index.html"> <button class="botaoVoltar"><i class="fa-solid fa-house"></i>HOME</button></a>
+    <header class="topo">
+        <div class="logo">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <h2>AgendaTempo</h2>
+        </div>
+    </header>
     <div id="app" class="container">
-        <header class="topo">
-            <div class="logo">
-                <a href="../index.html"> <button class="botaoVoltar"><i
-                            class="fa-solid fa-left-long"></i>HOME</button></a>
-                <i class="fa-solid fa-cloud-sun"></i>
-                <h2>AgendaTempo</h2>
-            </div>
-        </header>
         <div class="containerCenter">
             <div class="ctrlMes">
                 <button class="botaoMes " @click="mesAnterior"><i class="fa-solid fa-chevron-left"></i></button>
@@ -235,7 +234,8 @@
                                 <strong>{{ compromisso.horario }}</strong>
                                 <span> - {{ compromisso.descricao }}</span>
                             </div>
-                            <button class="trashMain" @click.stop="removerCompromisso(compromisso)" title="Excluir compromisso">
+                            <button class="trashMain" @click.stop="removerCompromisso(compromisso)"
+                                title="Excluir compromisso">
 
                                 <i class="fa-solid fa-trash"></i>
 
